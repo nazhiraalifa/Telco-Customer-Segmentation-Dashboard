@@ -150,51 +150,6 @@ streamlit run app.py
 
 Buka `http://localhost:8501`. Hentikan dengan `Ctrl + C`.
 
-## Upload ke GitHub
-
-### Cara A: Git (disarankan)
-
-1. Instal [Git](https://git-scm.com/downloads).
-2. Di [github.com/new](https://github.com/new), buat repository `telco-customer-segmentation`.
-   **Jangan** centang pembuatan README atau `.gitignore`.
-3. Di terminal, dari dalam folder proyek:
-
-```bash
-git init
-git add .
-git commit -m "Telco Customer Segmentation Dashboard"
-git branch -M main
-git remote add origin https://github.com/USERNAME/telco-customer-segmentation.git
-git push -u origin main
-```
-
-Ganti `USERNAME` dengan username GitHub-mu. Jika diminta login, ikuti jendela autentikasi di browser
-atau gunakan Personal Access Token (bukan password akun).
-
-### Cara B: Lewat website GitHub
-
-1. Buat repository baru, lalu pilih **uploading an existing file** (atau **Add file → Upload files**).
-2. Seret **isi** folder proyek (bukan folder luarnya), sehingga `app.py` berada di root repository.
-3. Klik **Commit changes**.
-4. `.gitignore` dan `.streamlit/` adalah item tersembunyi. Tampilkan dulu (macOS: `Cmd+Shift+.`;
-   Windows: *View → Hidden items*). Jika `.streamlit/config.toml` tidak ikut, buat lewat
-   **Add file → Create new file** dengan nama `.streamlit/config.toml`, lalu tempel isinya.
-5. Pastikan folder `data/` berisi 12 file.
-
-## Deploy ke Streamlit Community Cloud
-
-1. Buka [share.streamlit.io](https://share.streamlit.io) dan masuk dengan akun GitHub.
-2. Klik **Create app**, lalu **Yup, I have an app**.
-3. Isi **Repository** (`USERNAME/telco-customer-segmentation`), **Branch** (`main`), dan
-   **Main file path** (`app.py`).
-4. Opsional: atur **App URL**.
-5. Buka **Advanced settings**, pilih **Python 3.12**, lalu **Save**. Secrets tidak diperlukan.
-6. Klik **Deploy**, tunggu proses instalasi, lalu bagikan URL aplikasinya.
-
-Panduan resmi: [Deploy your app on Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy).
-
-Setiap `git push` ke branch tersebut akan memperbarui aplikasi.
-
 ### Jika terjadi masalah
 
 | Gejala | Solusi |
