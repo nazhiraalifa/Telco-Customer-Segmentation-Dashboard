@@ -1,0 +1,17 @@
+{
+  "_source": "Diekstrak dari kode dan output notebooks/tugas_dmv_revised.ipynb (nomor sel dihitung dari 0).",
+  "k_range": [
+    2,
+    6
+  ],
+  "random_state": 42,
+  "gamma": 0.5,
+  "gamma_rule": "0.5 x rata-rata simpangan baku fitur numerik terstandardisasi (sel 24)",
+  "medoid_fit_sample_size": 3000,
+  "silhouette_sample_size": {
+    "KMeans": 2000,
+    "KMedoids": 3000,
+    "KModes": 1200,
+    "KPrototypes": 1200
+  }
+}
